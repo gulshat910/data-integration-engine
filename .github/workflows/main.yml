@@ -1,0 +1,24 @@
+name: Tests
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Установить Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Установить pytest
+        run: pip install pytest pytest-cov
+
+      - name: Запустить тесты
+        run: pytest tests/ -v
+
+      - name: Проверить покрытие
+        run: pytest tests/ -v --cov=app --cov-report=term
