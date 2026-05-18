@@ -1,0 +1,6 @@
+id,amount,category,date
+1,100.50,food,2024-01-15
+2,200.00,transport,2024-01-16
+3,invalid_amount,utilities,2024-01-17
+4,-50.00,entertainment,2024-01-18
+5,300.75,food,2024-01-19

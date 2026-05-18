@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "processed_at": 5,
+    "successful_files": 5,
+    "partially_successful_files": 0,
+    "failed_files": 0,
+    "total_transactions": 15,
+    "suspicious_categories": [
+      "Возможный код валюты вместо категории: 'USD' в транзакции 11"
+    ]
+  },
+  "data": {
+    "food": {
+      "total_amount": 791.5,
+      "count": 5,
+      "transactions": [
+        {
+          "id": 1,
+          "amount": 100.5,
+          "date": "2024-01-15"
+        },
+        {
+          "id": 5,
+          "amount": 300.75,
+          "date": "2024-01-19"
+        },
+        {
+          "id": 6,
+          "amount": 150.0,
+          "date": "2024-01-20"
+        },
+        {
+          "id": 16,
+          "amount": 150.25,
+          "date": "2024-03-01"
+        },
+        {
+          "id": 19,
+          "amount": 90.0,
+          "date": "2024-03-04"
+        }
+      ]
+    },
+    "transport": {
+      "total_amount": 576.0,
+      "count": 3,
+      "transactions": [
+        {
+          "id": 2,
+          "amount": 200.0,
+          "date": "2024-01-16"
+        },
+        {
+          "id": 12,
+          "amount": 200.5,
+          "date": "2024-02-04"
+        },
+        {
+          "id": 17,
+          "amount": 175.5,
+          "date": "2024-03-02"
+        }
+      ]
+    },
+    "utilities": {
+      "total_amount": 1250.0,
+      "count": 2,
+      "transactions": [
+        {
+          "id": 8,
+          "amount": 450.0,
+          "date": "2024-01-23"
+        },
+        {
+          "id": 15,
+          "amount": 800.0,
+          "date": "2024-02-07"
+        }
+      ]
+    },
+    "rent": {
+      "total_amount": 2000.0,
+      "count": 3,
+      "transactions": [
+        {
+          "id": 9,
+          "amount": 500.0,
+          "date": "2024-02-01"
+        },
+        {
+          "id": 13,
+          "amount": 1000.0,
+          "date": "2024-02-05"
+        },
+        {
+          "id": 20,
+          "amount": 500.0,
+          "date": "2024-03-05"
+        }
+      ]
+    },
+    "USD": {
+      "total_amount": 300.0,
+      "count": 1,
+      "transactions": [
+        {
+          "id": 11,
+          "amount": 300.0,
+          "date": "2024-02-03"
+        }
+      ]
+    },
+    "entertainment": {
+      "total_amount": 225.75,
+      "count": 1,
+      "transactions": [
+        {
+          "id": 18,
+          "amount": 225.75,
+          "date": "2024-03-03"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+[
+  {"id": 6, "amount": 150.00, "category": "food", "date": "2024-01-20"},
+  {"id": 7, "amount": -75.00, "category": "transport", "date": "2024-01-21"},
+  {"id": 1, "amount": 200.00, "category": "food", "date": "2024-01-22"},
+  {"id": 8, "amount": 450.00, "category": "utilities", "date": "2024-01-23"}
+]
